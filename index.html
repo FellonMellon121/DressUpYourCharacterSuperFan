@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- link the CSS file -->
+    <link rel="stylesheet" href="style.css" />
+    <title>Checkerboard Challenge</title>
+  </head>
+  <body>
+    <div class="column">
+      <div class="row3">
+        <div class="box2 center-content">
+          <img src="images/body1.png" id="HairDisplay" />
+        </div>
+        <div class="box2 center-content">
+          <img src="images/body2.png" id="ShirtDisplay" />
+        </div>
+        <div class="box2 center-content">
+          <img src="images/body3.png" id="PantsDisplay" />
+        </div>
+      </div>
+    </div>
+    <div class="column2">
+      <div class="row1">
+        <div class="row4">
+          <div class="box1 center-content">
+            <img
+              src="images/hair1.png"
+              class="clickable3"
+              onclick="HairOne()"
+              id="Hair1"
+            />
+          </div>
+          <div class="box1 center-content">
+            <img
+              src="images/hair2.png"
+              class="clickable3"
+              id="Hair2"
+              onclick="HairTwo()"
+            />
+          </div>
+          <div class="box1 center-content">
+            <img
+              src="images/hair3.png"
+              class="clickable3"
+              onclick="HairThree()"
+              id="Hair3"
+            />
+          </div>
+        </div>
+        <div class="row4">
+          <div class="box1 center-content">
+            <img
+              src="images/shirt1.png"
+              class="clickable3"
+              onclick="ShirtOne()"
+              id="ShirtDisplay"
+            />
+          </div>
+          <div class="box1 center-content">
+            <img
+              src="images/shirt2.png"
+              class="clickable3"
+              onclick="ShirtTwo()"
+              id="ShirtDisplay"
+            />
+          </div>
+          <div class="box1 center-content">
+            <img
+              src="images/shirt3.png"
+              class="clickable3"
+              onclick="ShirtThree()"
+              id="ShirtDisplay"
+            />
+          </div>
+        </div>
+        <div class="row4">
+          <div class="box1 center-content">
+            <img
+              src="images/pants1.png"
+              class="clickable3"
+              onclick="PantsOne()"
+              id="PantsDisplay"
+            />
+          </div>
+          <div class="box1 center-content">
+            <img
+              src="images/pants2.png"
+              class="clickable3"
+              onclick="PantsTwo()"
+              id="PantsDisplay"
+            />
+          </div>
+          <div class="box1 center-content">
+            <img
+              src="images/pants3.png"
+              class="clickable3"
+              onclick="PantsThree()"
+              id="PantsDisplay"
+            />
+          </div>
+        </div>
+      </div>
+      <div class="row2">
+        <div class="box3 center-content">
+          <img
+            src="images/complete.png"
+            class="clickable3"
+            onclick="Complete()"
+          />
+        </div>
+        <div class="box3 center-content">
+          <img src="images/reset.png" class="clickable3" onclick="Reset()" />
+        </div>
+      </div>
+    </div>
+    <audio src="sounds/clicking1.wav" id="my-click"></audio>
+    <script src="script.js"></script>
+  </body>
+</html>
