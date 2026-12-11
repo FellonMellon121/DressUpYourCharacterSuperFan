@@ -1,0 +1,191 @@
+/* the 100vh and 100vw set the size of the body to fill the viewport (screen) */
+body {
+  height: 100vh;
+  width: 100vw;
+  margin: 0;
+  display: flex;
+  background-image: url("images/background1.png");
+  cursor: crosshair;
+}
+/* this class specifies shape */
+.row1 {
+  height: 85%;
+  width: 100%;
+  display: block;
+}
+.row2 {
+  height: 15%;
+  width: 100%;
+  display: flex;
+}
+.row3 {
+  height: 100%;
+  width: 100%;
+  display: block;
+}
+.row4 {
+  height: 33.33%;
+  width: 100%;
+  display: flex;
+}
+.row5 {
+  height: 19%;
+  width: 100%;
+  display: block;
+}
+.column {
+  height: 100%;
+  width: 100%;
+  display: flex;
+}
+.column2 {
+  height: 100%;
+  width: 100%;
+  display: block;
+}
+.box1 {
+  height: 100%;
+  width: 100%;
+}
+.box2 {
+  height: 33.33%;
+  width: 100%;
+}
+.box3 {
+  height: 100%;
+  width: 100%;
+}
+.center-content {
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+img {
+  max-height: 100%;
+  max-width: 100%;
+}
+
+/*hovering effect */
+
+.clickable3 {
+  transition: transform 0.2s ease;
+}
+.clickable3:hover {
+  transform: translateY(-8px) scale(1.08);
+  filter: brightness(100%) drop-shadow(2px 8px 3px);
+}
+.clickable3:active {
+  transform: translateY(2px) scale(0.92);
+}
+/* these classes specify color */
+.green {
+  background-color: #0c9200;
+}
+.torqoise {
+  background-color: #307062;
+}
+.bronze {
+  background-color: #ffbb00;
+}
+.hot-pink {
+  background-color: #ff006a;
+}
+.pink {
+  background-color: #c7197e;
+}
+.blue {
+  background-color: #2638dd;
+}
+.red {
+  background-color: #c52323;
+}
+.purple {
+  background-color: #571e77;
+}
+.orange {
+  background-color: #e0401c;
+}
+.yellow {
+  background-color: #909200;
+}
+.grey {
+  background-color: #616361;
+}
+.black {
+  background-color: #000000;
+}
+.baby-blue {
+  background-color: #33c5d5;
+}
+/* styles if the screen is 600px or less */
+@media only screen and (max-width: 800px) {
+  body {
+    height: 100vh;
+    width: 100vw;
+    margin: 0;
+    display: block;
+  }
+  .column {
+    height: 50%;
+    width: 100%;
+    display: block;
+  }
+  .column2 {
+    height: 50%;
+    width: 100%;
+    display: flex;
+  }
+  .row1 {
+    height: 100%;
+    width: 85%;
+    display: block;
+  }
+  .row2 {
+    height: 50%;
+    width: 15%;
+    display: block;
+  }
+  .row4 {
+    height: 33.33%;
+    width: 100%;
+    display: flex;
+  }
+}
+
+@media only screen and (max-width: 600px) {
+  body {
+    height: 100vh;
+    width: 100vw;
+    margin: 0;
+    display: block;
+  }
+  .column {
+    height: 50%;
+    width: 100%;
+    display: block;
+  }
+  .column2 {
+    height: 50%;
+    width: 100%;
+    display: block;
+  }
+  .row1 {
+    height: 85%;
+    width: 100%;
+    display: block;
+  }
+  .row2 {
+    height: 15%;
+    width: 100%;
+    display: flex;
+  }
+  .row4 {
+    height: 33.33%;
+    width: 100%;
+    display: flex;
+  }
+  .box1 {
+    height: 100%;
+    width: 100%;
+  }
+}
